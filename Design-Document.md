@@ -1,4 +1,4 @@
-# CharityNow
+# Runner
 An app for runners to draw out and save custom routes and keep track of their running escapades.
 ​
 ## Audience
