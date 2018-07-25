@@ -11,7 +11,7 @@ A user is greeted with a login or sign up screen. After logging in, they will no
 ​
 # Technical
 ## Models
-* Route model - has array of locations where each turn or point is.
+* Route model - has array of locations/coordinates where each turn or point is.
 ​
 ## Views
 * Login View
@@ -27,9 +27,10 @@ A user is greeted with a login or sign up screen. After logging in, they will no
 * Table View Controller
 * Map View Controller
 * Route Detail View Controller
+* Route Creation View Controller
 ​
 ## Other
-* Route Service - creates routes
+* Route Service - creates routes and writes them to firebase
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
